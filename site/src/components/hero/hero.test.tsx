@@ -10,6 +10,15 @@ describe('Hero', () => {
     ).toBeInTheDocument();
   });
 
+  it('puts concrete team impact under the headline before the work links', () => {
+    render(<Hero />);
+
+    const heading = screen.getByRole('heading', { level: 1 });
+    const proof = screen.getByText(/around ten developers across several teams/i);
+    expect(proof).toHaveTextContent(/without changing the engine/i);
+    expect(heading.nextElementSibling).toContainElement(proof);
+  });
+
   it('links to the work section and to GitHub', () => {
     render(<Hero />);
 
