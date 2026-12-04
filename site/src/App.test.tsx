@@ -22,6 +22,15 @@ describe('App', () => {
     expect(container.querySelector('#work')).not.toHaveTextContent('Sync Engine');
   });
 
+  it('describes Repo Orchestrator M3 without implying a live model evaluation', () => {
+    const { container } = render(<App />);
+
+    const work = container.querySelector('#work');
+    expect(work).toHaveTextContent('M1–M3 implemented');
+    expect(work).toHaveTextContent('Investigator tested offline');
+    expect(work).not.toHaveTextContent('M1–M2 implemented');
+  });
+
   it('renders the main landmark with the hero headline', () => {
     render(<App />);
 

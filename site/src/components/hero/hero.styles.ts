@@ -42,6 +42,12 @@ export const Lede = styled.p`
   color: ${theme.color.muted};
 `;
 
+export const TeamImpact = styled.span`
+  display: block;
+  margin-top: 0.7rem;
+  color: ${theme.color.text};
+`;
+
 export const Actions = styled.div`
   display: flex;
   flex-wrap: wrap;

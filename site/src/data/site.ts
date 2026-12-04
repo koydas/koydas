@@ -90,15 +90,17 @@ const GITHUB = 'https://github.com/koydas';
 export const leverageClosing =
   'The goal is to make the engineering organization stronger without making it dependent on me.';
 
+export const maestroImpact = {
+  source: 'Maestro',
+  text: 'Around ten developers across several teams used my extension contracts to build templates without changing the engine.',
+};
+
 export const leverage: Principle[] = [
   {
     title: 'Design for leverage',
     body: 'Build the foundation that removes a recurring problem for every team, not the feature that solves it once.',
     evidence: [
-      {
-        source: 'Maestro',
-        text: 'A reusable engine with extension contracts. Around ten developers across several teams built templates on it without modifying the engine.',
-      },
+      maestroImpact,
     ],
   },
   {
@@ -143,7 +145,7 @@ export const leverage: Principle[] = [
       },
       {
         source: 'repo-orchestrator',
-        text: 'Detects drift between repositories’ claims about each other. Scan and PR-impact analysis are implemented; remediation planning is design only.',
+        text: 'Detects drift, analyzes PR impact and investigates selected claims without writing to repositories. The investigator has been evaluated offline; remediation planning is design only.',
         href: `${GITHUB}/repo-orchestrator`,
       },
     ],

@@ -48,8 +48,8 @@ export const projects: Project[] = [
     id: 'repo-orchestrator',
     title: 'Repo Orchestrator',
     summary:
-      'Cross-repository coherence: a deterministic, read-only scan that finds where one repo’s claims about another have drifted, with evidence pinned to commits.',
-    highlights: ['M1–M2 implemented', '14 proposed ADRs', 'Read-only by design'],
+      'Read-only cross-repository drift scans, PR impact analysis, and opt-in AI investigation with evidence pinned to commits.',
+    highlights: ['M1–M3 implemented', 'Investigator tested offline', 'Read-only by design'],
     tags: ['Cross-repo', 'Architecture', 'Deterministic'],
     links: [
       { label: 'Dashboard', href: 'https://koydas.github.io/repo-orchestrator/' },

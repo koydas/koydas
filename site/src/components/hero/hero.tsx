@@ -1,7 +1,7 @@
 import Icon from '../icons/icon';
 import LinkButton from '../link-button/link-button';
 import PipelineDiagram from '../pipeline-diagram/pipeline-diagram';
-import { pillars, site } from '../../data/site';
+import { maestroImpact, pillars, site } from '../../data/site';
 import { PageHead } from '../../site-kit/react/SiteShell';
 import {
   Actions,
@@ -11,6 +11,7 @@ import {
   PanelTitle,
   Pillar,
   Pillars,
+  TeamImpact,
 } from './hero.styles';
 
 const evidenceChecks = [
@@ -26,7 +27,14 @@ export default function Hero() {
       <PageHead
         eyebrow="AI-native engineering · Platform engineering · DevEx"
         title="I build the foundations that make AI agents reliable."
-        lede="Agent harnesses, safe execution, evaluations and developer platforms."
+        lede={
+          <>
+            Agent harnesses, safe execution, evaluations and developer platforms.
+            <TeamImpact>
+              <strong>{maestroImpact.source}:</strong> {maestroImpact.text}
+            </TeamImpact>
+          </>
+        }
         titleId="hero-title"
       />
     <HeroSection aria-labelledby="hero-title">
