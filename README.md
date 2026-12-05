@@ -26,7 +26,6 @@ Platform engineer — AI-native engineering, platform engineering and DevEx. I b
 |---|---|
 | [`sync-engine`](https://github.com/koydas/sync-engine) | Webhooks drop events, polling is late: a Python sync engine built around 11 integration failure modes, each mapped to an ADR and a test. |
 | [`fullstack-pilot`](https://github.com/koydas/fullstack-pilot) | Node, Python and .NET on MongoDB, PostgreSQL and SQL Server — with CI that tests database image upgrades against existing data. |
-| [`koydas-ah`](https://github.com/koydas/koydas-ah) | Lua addon for World of Warcraft that tracks auction sales and lost deposits, and estimates crafting margins from scanned prices. [Project page](https://koydas.github.io/koydas-ah/). |
 
 ```mermaid
 flowchart LR

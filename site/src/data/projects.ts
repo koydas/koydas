@@ -66,7 +66,7 @@ export const foundations: Project[] = [
     summary: 'Eventual consistency under real-world failure: webhooks for speed, REST reconciliation for recovery.',
     highlights: ['90 tests', 'Property-based convergence', 'Versioned idempotent writes'],
     tags: ['Distributed Systems', 'Reconciliation', 'Python'],
-    links: [{ label: 'GitHub', href: `${GITHUB}/sync-engine` }],
+    links: [{ label: 'Explore on GitHub', href: `${GITHUB}/sync-engine` }],
   },
   {
     id: 'fullstack-pilot',
@@ -74,7 +74,15 @@ export const foundations: Project[] = [
     summary: 'A polyglot reference platform where architecture decisions become executable CI guarantees.',
     highlights: ['Database upgrade safety', 'Runtime consistency', 'End-to-end integration'],
     tags: ['Platform Engineering', 'CI/CD', 'Polyglot'],
-    links: [{ label: 'GitHub', href: `${GITHUB}/fullstack-pilot` }],
+    links: [{ label: 'Explore on GitHub', href: `${GITHUB}/fullstack-pilot` }],
+  },
+  {
+    id: 'koydas-ah',
+    title: 'Koydas AH',
+    summary: 'A World of Warcraft addon that records auction outcomes and estimates crafting margins from scanned prices.',
+    highlights: ['Sales history', 'Lost deposits', 'Crafting margins'],
+    tags: ['Lua', 'World of Warcraft'],
+    links: [{ label: 'View project site', href: 'https://koydas.github.io/koydas-ah/' }],
   },
 ];
 

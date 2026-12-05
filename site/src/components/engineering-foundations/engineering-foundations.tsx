@@ -19,7 +19,7 @@ export default function EngineeringFoundations() {
               {project.tags.map((tag) => <li key={tag}>{tag}</li>)}
             </Tags>
             <FoundationLink href={project.links[0].href} target="_blank" rel="noopener noreferrer">
-              Explore on GitHub <span aria-hidden="true">↗</span>
+              {project.links[0].label} <span aria-hidden="true">↗</span>
             </FoundationLink>
           </FoundationCard>
         ))}

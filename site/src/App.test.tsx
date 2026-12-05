@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import App from './App';
 import { navItems } from './data/site';
 
@@ -20,6 +20,14 @@ describe('App', () => {
     expect(foundation).toHaveTextContent('FullStack Pilot');
     expect(foundation?.querySelectorAll('a[href^="https://github.com/koydas/"]')).toHaveLength(2);
     expect(container.querySelector('#work')).not.toHaveTextContent('Sync Engine');
+  });
+
+  it('links the Koydas AH foundation card to the published project site', () => {
+    render(<App />);
+
+    const card = screen.getByRole('article', { name: 'Koydas AH' });
+    expect(within(card).getByRole('link', { name: 'View project site' }))
+      .toHaveAttribute('href', 'https://koydas.github.io/koydas-ah/');
   });
 
   it('describes Repo Orchestrator M3 without implying a live model evaluation', () => {
