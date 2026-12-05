@@ -17,6 +17,18 @@ export const projects: Project[] = [
     visual: { type: 'pipeline' },
   },
   {
+    id: 'harness-bench',
+    title: 'Harness Bench',
+    summary:
+      'Offline LLMOps benchmark measuring agentic SDLC reliability with the model held fixed: controlled ablations, pinned configurations and an independent test oracle.',
+    highlights: ['Qwen3 14B: 10% → 33.3% resolved runs', '30 runs per configuration', 'Independent test oracle'],
+    tags: ['LLMOps', 'LLM Evaluation', 'Reliability'],
+    links: [
+      { label: 'Experimental report', href: `${GITHUB}/harness-bench/blob/main/docs/EXPERIMENTAL-REPORT.md` },
+      { label: 'GitHub', href: `${GITHUB}/harness-bench` },
+    ],
+  },
+  {
     id: 'ai-dev-tools',
     title: 'AI Dev Tools',
     summary:
