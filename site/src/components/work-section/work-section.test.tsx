@@ -11,6 +11,15 @@ describe('WorkSection', () => {
     });
   });
 
+  it('links Harness Bench to the repository and experimental report', () => {
+    render(<WorkSection />);
+
+    const card = screen.getByRole('article', { name: 'Harness Bench' });
+    expect(card).toHaveTextContent('10% → 33.3% resolved runs');
+    expect(card.querySelector('a[href="https://github.com/koydas/harness-bench"]')).not.toBeNull();
+    expect(card.querySelector('a[href="https://github.com/koydas/harness-bench/blob/main/docs/EXPERIMENTAL-REPORT.md"]')).not.toBeNull();
+  });
+
   it('features only the first project', () => {
     render(<WorkSection />);
 
