@@ -13,6 +13,7 @@ export const projects: Project[] = [
     links: [
       { label: 'Live demo', href: 'https://koydas.github.io/autonomous-dev-loop/' },
       { label: 'GitHub', href: `${GITHUB}/autonomous-dev-loop` },
+      { label: 'Test Protocol skill: Security Grade A', href: 'https://www.skillsdirectory.com/skills/koydas-test-protocol' },
     ],
     visual: { type: 'pipeline' },
   },
