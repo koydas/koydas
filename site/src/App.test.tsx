@@ -31,6 +31,13 @@ describe('App', () => {
     expect(work).not.toHaveTextContent('M1–M2 implemented');
   });
 
+  it('links the Autonomous Dev Loop Test Protocol skill security grade', () => {
+    render(<App />);
+
+    const link = screen.getByRole('link', { name: 'Test Protocol skill: Security Grade A' });
+    expect(link).toHaveAttribute('href', 'https://www.skillsdirectory.com/skills/koydas-test-protocol');
+  });
+
   it('renders the main landmark with the hero headline', () => {
     render(<App />);
 
