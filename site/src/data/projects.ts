@@ -8,7 +8,7 @@ export const projects: Project[] = [
     title: 'Autonomous Dev Loop',
     summary:
       'Issue → AI PR → evidence-backed AI review → auto-fix → human merge, on GitHub Actions.',
-    highlights: ['2,400+ tests', '59 ADRs', 'Eval gates'],
+    highlights: ['2,400+ tests', '59 ADRs', 'Eval gates', 'Portable ADR skill pilot'],
     tags: ['GitHub Actions', 'Guardrails', 'Multi-agent'],
     links: [
       { label: 'Live demo', href: 'https://koydas.github.io/autonomous-dev-loop/' },
@@ -34,11 +34,12 @@ export const projects: Project[] = [
     title: 'AI Dev Tools',
     summary:
       'Interactive agent workflows in Claude Code, grounded in real test results.',
-    highlights: ['Typed builders', 'Adversarial challenger', 'Test-running reviewer'],
+    highlights: ['Typed builders', 'Adversarial challenger', 'Test-running reviewer', 'LLM-agnostic documentation policy'],
     tags: ['Claude Code', 'DevEx', 'Workflow'],
     links: [
       { label: 'Dashboard', href: 'https://koydas.github.io/ai-dev-tools/' },
       { label: 'GitHub', href: `${GITHUB}/ai-dev-tools` },
+      { label: 'Model and harness portability', href: `${GITHUB}/ai-dev-tools/blob/main/docs/portability.md` },
     ],
     visual: {
       type: 'commands',

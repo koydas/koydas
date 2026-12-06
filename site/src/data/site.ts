@@ -116,6 +116,11 @@ export const leverage: Principle[] = [
         text: 'Shipped as a Claude Code plugin: a repository adopts it with two settings keys.',
         href: `${GITHUB}/ai-dev-tools/blob/main/docs/adr/ADR-018-consumer-repo-adoption.md`,
       },
+      {
+        source: 'Cross-repository standards',
+        text: 'LLM-agnostic documentation policy deployed across 42 repositories, with deterministic drift checks. The ADR skill pilot supports Claude Code and Codex/Qwen Code discovery; other hosts can load the instructions explicitly. Execution is harness-specific, and cross-model behavior still needs evaluation.',
+        href: `${GITHUB}/ai-dev-tools/blob/main/docs/portability.md`,
+      },
     ],
   },
   {
