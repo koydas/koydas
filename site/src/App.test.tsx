@@ -38,6 +38,14 @@ describe('App', () => {
     expect(link).toHaveAttribute('href', 'https://www.skillsdirectory.com/skills/koydas-test-protocol');
   });
 
+  it('shows the cross-repository policy and distinguishes portability from model evaluation', () => {
+    const { container } = render(<App />);
+    const impact = container.querySelector('#impact');
+    expect(impact).toHaveTextContent('LLM-agnostic documentation policy deployed across 42 repositories');
+    expect(impact).toHaveTextContent('cross-model behavior still needs evaluation');
+    expect(screen.getByRole('link', { name: 'Model and harness portability' })).toHaveAttribute('href', 'https://github.com/koydas/ai-dev-tools/blob/main/docs/portability.md');
+  });
+
   it('renders the main landmark with the hero headline', () => {
     render(<App />);
 
