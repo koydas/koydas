@@ -59,6 +59,18 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'task-coordinator',
+    title: 'Task Coordinator',
+    summary:
+      'Read-only GitHub issue discovery and explainable rule simulation across public repositories; execution is intentionally disabled.',
+    highlights: ['Paginated issue discovery', 'Explainable dry-run decisions', 'ADR-backed design'],
+    tags: ['GitHub API', 'Python', 'Automation'],
+    links: [
+      { label: 'Simulation guide', href: `${GITHUB}/task-coordinator/blob/main/docs/simulation.md` },
+      { label: 'GitHub', href: `${GITHUB}/task-coordinator` },
+    ],
+  },
+  {
     id: 'repo-orchestrator',
     title: 'Repo Orchestrator',
     summary:
