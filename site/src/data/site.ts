@@ -150,7 +150,7 @@ export const leverage: Principle[] = [
       },
       {
         source: 'repo-orchestrator',
-        text: 'Detects drift, analyzes PR impact and investigates selected claims without writing to repositories. The investigator has been evaluated offline; remediation planning is design only.',
+        text: 'Checks cross-repository drift and PR-boundary contract compatibility (ADL findings.json and Harness Bench interfaces), distinguishing introduced breakages from pre-existing findings. Consumer-owned tests can provide attested evidence without executing repository code. Investigation was evaluated offline; remediation remains design only.',
         href: `${GITHUB}/repo-orchestrator`,
       },
     ],

@@ -13,7 +13,7 @@ Platform engineer — AI-native engineering, platform engineering and DevEx. I b
 | [`ai-dev-tools`](https://github.com/koydas/ai-dev-tools) | The interactive counterpart in Claude Code: typed builders, an adversarial challenger, and a reviewer that runs your tests before it calls a patch done. [Dashboard](https://koydas.github.io/ai-dev-tools/). |
 | [`agent-patterns`](https://github.com/koydas/agent-patterns) | 21 multi-agent patterns indexed by the problem they solve — diagrams, trade-offs, failure modes, runnable code, and an [interactive playground](https://koydas.github.io/agent-patterns/) where each pattern runs as a simulation. 16 run in public repos. |
 | [`task-coordinator`](https://github.com/koydas/task-coordinator) | **Read-only GitHub issue coordination prototype.** Discovers open issues across public repositories, evaluates configurable rules, and explains suggested actions without executing them. Python, CI, ADRs and [simulation documentation](https://github.com/koydas/task-coordinator/blob/main/docs/simulation.md). |
-| [`repo-orchestrator`](https://github.com/koydas/repo-orchestrator) | **M1–M3 implemented; M4–M5 design only.** Read-only cross-repository drift scans and PR impact analysis, with evidence pinned to commits. M3 adds opt-in, bounded LLM investigation with code-verified evidence and human validation; evaluated offline, not yet with a live model. [Dashboard](https://koydas.github.io/repo-orchestrator/). |
+| [`repo-orchestrator`](https://github.com/koydas/repo-orchestrator) | **M1–M3 implemented; M4–M5 design only.** Read-only cross-repository drift scans and PR impact analysis, with evidence pinned to commits. An opt-in eight-repository profile (#22) covers `harness-bench` and `repo-orchestrator` without changing the historical six-repository baseline. Deterministic PR-boundary contract checks (#23) distinguish compatible changes, breaking changes and insufficient evidence for ADL → `ai-dev-tools` (`findings.json`) and ADL → `harness-bench` (consumed interfaces); introduced breakages fail the gate, pre-existing findings do not. Consumer-owned executable test attestations can supply separate evidence without Repo Orchestrator executing repository code. M3 adds opt-in, bounded LLM investigation with code-verified evidence and human validation; evaluated offline, not yet with a live model. [Dashboard](https://koydas.github.io/repo-orchestrator/). |
 
 ### Infrastructure
 
@@ -35,7 +35,7 @@ flowchart LR
         adl["autonomous-dev-loop<br/>headless · GitHub Actions"]
         adt["ai-dev-tools<br/>interactive · Claude Code"]
         ap["agent-patterns"]
-        ro["repo-orchestrator<br/>M1–M3 · scan, PR impact, investigation"]
+        ro["repo-orchestrator<br/>M1–M3 · drift, contract checks, PR impact"]
     end
     subgraph infra["Self-hosted infrastructure"]
         gh["gitops-homelab<br/>microk8s · ArgoCD · GTX 1060"]
