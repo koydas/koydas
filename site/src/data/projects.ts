@@ -75,7 +75,7 @@ export const projects: Project[] = [
     title: 'Repo Orchestrator',
     summary:
       'Read-only cross-repository coherence and PR impact analysis, with deterministic compatibility checks for producer-consumer contracts and commit-pinned evidence.',
-    highlights: ['8-repo opt-in scope', 'PR contract checks: ADL → AI Dev Tools / Harness Bench', 'Introduced regressions gated; existing findings preserved', 'M1–M3 implemented'],
+    highlights: ['8-repo opt-in scope', 'PR contract checks: ADL → AI Dev Tools / Harness Bench', 'Introduced regressions gated; existing findings preserved', 'M1–M3 implemented', 'Investigator tested offline'],
     tags: ['Cross-repo', 'Architecture', 'Deterministic'],
     links: [
       { label: 'Dashboard', href: 'https://koydas.github.io/repo-orchestrator/' },
