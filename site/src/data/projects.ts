@@ -8,7 +8,7 @@ export const projects: Project[] = [
     title: 'Autonomous Dev Loop',
     summary:
       'Issue → AI PR → evidence-backed AI review → auto-fix → human merge, on GitHub Actions.',
-    highlights: ['2,400+ tests', '59 ADRs', 'Eval gates', 'Portable ADR skill pilot'],
+    highlights: ['2,400+ tests', '68 ADRs', 'Eval gates', 'Portable ADR skill pilot'],
     tags: ['GitHub Actions', 'Guardrails', 'Multi-agent'],
     links: [
       { label: 'Live demo', href: 'https://koydas.github.io/autonomous-dev-loop/' },
@@ -56,6 +56,18 @@ export const projects: Project[] = [
     links: [
       { label: 'Playground', href: 'https://koydas.github.io/agent-patterns/' },
       { label: 'GitHub', href: `${GITHUB}/agent-patterns` },
+    ],
+  },
+  {
+    id: 'task-coordinator',
+    title: 'Task Coordinator',
+    summary:
+      'Read-only GitHub issue discovery and explainable rule simulation across public repositories; execution is intentionally disabled.',
+    highlights: ['Paginated issue discovery', 'Explainable dry-run decisions', 'ADR-backed design'],
+    tags: ['GitHub API', 'Python', 'Automation'],
+    links: [
+      { label: 'Simulation guide', href: `${GITHUB}/task-coordinator/blob/main/docs/simulation.md` },
+      { label: 'GitHub', href: `${GITHUB}/task-coordinator` },
     ],
   },
   {
